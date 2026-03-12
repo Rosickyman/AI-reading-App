@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-olive-dark: #52591D;
+  --color-olive-light: #D0D98B;
+  --color-earth-dark: #594A3E;
+  --color-earth-light: #A6785D;
+  --color-cream: #F2F2F2;
+  
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Georgia', 'Cambria', 'Times New Roman', 'Times', serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
